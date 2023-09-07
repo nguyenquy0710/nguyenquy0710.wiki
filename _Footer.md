@@ -1,1 +1,1 @@
-Supported by the [Github Wiki](https://github.com/). Made with [nguyenquy0710](https://github.com/nguyenquy0710/nguyenquy0710/wiki)
+Supported by the [Github Wiki](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis). Made with [nguyenquy0710](https://github.com/nguyenquy0710/nguyenquy0710/wiki)
